@@ -1,0 +1,19 @@
+{
+    "name": "mp-facilito",
+    "version": "0.0.0",
+    "private": true,
+    "type": "module",
+    "description": "Marketplace with tools for claude code course",
+    "workspaces": [
+        "plugins/*"
+    ],
+    "scripts": {
+        "version": "changeset version && node scripts/sync-plugin-versions.js",
+        "release": "changeset publish",
+        "sync:plugin-versions": "node scripts/sync-plugin-versions.js",
+        "check:plugin-versions": "node scripts/check-plugin-versions.js"
+    },
+    "devDependencies": {
+        "@changesets/cli": "^2.27.0"
+    }
+}

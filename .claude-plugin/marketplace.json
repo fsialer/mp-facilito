@@ -1,20 +1,20 @@
 {
-    "name":"mp-facilito",
-    "owner":{
-        "name":"Fernando Sialer",
-        "email":"asialer05@hotmail.com",
-        "url":"https://github.com/fsialer/mp-facilito.git"
+    "name": "mp-facilito",
+    "owner": {
+        "name": "Fernando Sialer",
+        "email": "asialer05@hotmail.com",
+        "url": "https://github.com/fsialer/mp-facilito.git"
     },
-    "metadata":{
-        "description":"Marketplace with tools for claude code course",
-        "version":"0.0.0"
+    "metadata": {
+        "description": "Marketplace with tools for claude code course",
+        "version": "0.0.0"
     },
-    "plugins":[
+    "plugins": [
         {
-            "name":"development-tools",
-            "version":"0.0.1",
-            "description":"Tools for development",
-            "source":"./plugins/facilito-developer"
+            "name": "development-tools",
+            "version": "0.0.1",
+            "description": "Tools for development",
+            "source": "./plugins/facilito-developer"
         }
     ]
 }
