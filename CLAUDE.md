@@ -67,7 +67,7 @@ The `version` script runs `changeset version` followed by `scripts/sync-plugin-v
 
 | Plugin | package.json | plugin.json | marketplace.json |
 |--------|--------------|-------------|------------------|
-| development-tools | `0.0.1` | `0.0.1` | `0.0.1` |
+| development-tools | `0.0.2` | `0.0.2` | `0.0.2` |
 
 All three manifests must always show the same version.
 
